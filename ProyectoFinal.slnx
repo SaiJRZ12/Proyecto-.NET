@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ArtesAPI/ArtesAPI.csproj" />
+  <Project Path="ConsolaAPP/ConsolaAPP.csproj" />
+</Solution>
